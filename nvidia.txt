@@ -1,5 +1,2 @@
 download.nvidia.com
-uk.download.nvidia.com
-us.download.nvidia.com
-international.download.nvidia.com
-developer.download.nvidia.com
+*.download.nvidia.com
