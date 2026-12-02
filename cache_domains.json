@@ -76,6 +76,11 @@
       "domain_files": ["nintendo.txt"]
     },
     {
+      "name": "nvidia",
+      "description": "Nvidia Drivers",
+      "domain_files": ["nvidia.txt"]
+    },
+    {
       "name": "origin",
       "description": "CDN for Origin",
       "notes": "Should be enabled for HTTP traffic only or with a HTTPS proxy else origin client download fails",
